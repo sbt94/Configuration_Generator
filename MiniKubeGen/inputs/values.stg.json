@@ -1,0 +1,11 @@
+{
+    "appName": "my-awesome-app",
+    "config": 
+    {
+        "enviromentName": "staging",
+        "replicaCount": 1,
+        "imageTag": "1.2.3-beta",
+        "logLevel": "Debug",
+        "apiUrl": "https://api.stg.my-awesome-app.com"
+    }
+}

@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: my-awesome-app-config
+  labels:
+    app: my-awesome-app
+data:
+  LOG_LEVEL: Warning
+  API_URL: https://api.my-awesome-app.com
+  ENVIRONMENT: 

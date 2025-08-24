@@ -1,0 +1,17 @@
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\bin\Debug\net8.0\MiniKubeGen.exe
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\bin\Debug\net8.0\MiniKubeGen.deps.json
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\bin\Debug\net8.0\MiniKubeGen.runtimeconfig.json
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\bin\Debug\net8.0\MiniKubeGen.dll
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\bin\Debug\net8.0\MiniKubeGen.pdb
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\bin\Debug\net8.0\YamlDotNet.dll
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\obj\Debug\net8.0\MiniKubeGen.csproj.AssemblyReference.cache
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\obj\Debug\net8.0\MiniKubeGen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\obj\Debug\net8.0\MiniKubeGen.AssemblyInfoInputs.cache
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\obj\Debug\net8.0\MiniKubeGen.AssemblyInfo.cs
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\obj\Debug\net8.0\MiniKubeGen.csproj.CoreCompileInputs.cache
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\obj\Debug\net8.0\MiniKube.FF6EE90C.Up2Date
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\obj\Debug\net8.0\MiniKubeGen.dll
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\obj\Debug\net8.0\refint\MiniKubeGen.dll
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\obj\Debug\net8.0\MiniKubeGen.pdb
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\obj\Debug\net8.0\MiniKubeGen.genruntimeconfig.cache
+C:\Users\Shahar\Documents\Projects\First_kubernetes_project\MiniKubeGen\obj\Debug\net8.0\ref\MiniKubeGen.dll

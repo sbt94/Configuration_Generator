@@ -1,0 +1,11 @@
+{
+    "appName": "my-awesome-app",
+    "config": 
+    {
+        "enviromentName": "production",
+        "replicaCount": 3,
+        "imageTag": "1.2.3",
+        "logLevel": "Warning",
+        "apiUrl": "https://api.my-awesome-app.com"
+    }
+}
